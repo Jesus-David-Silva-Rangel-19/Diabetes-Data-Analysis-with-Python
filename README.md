@@ -1,65 +1,25 @@
-# 🩺 Diabetes Data Analysis with Python
+### Identificación de Factores Asociados a la Diabetes
 
-¡Bienvenido al repositorio **Diabetes Data Analysis with Python**! Este proyecto está dedicado al análisis y modelado predictivo de datos relacionados con la diabetes, utilizando herramientas modernas de ciencia de datos y machine learning.
+**Descripción del Proyecto:**
 
----
+Este proyecto realiza un análisis exploratorio y preparación de datos sobre un conjunto de 100 000 registros clínicos orientados a la predicción de diabetes. El objetivo principal es comprender los factores que más influyen en la presencia de la enfermedad y sentar las bases para el modelado predictivo. Se emplearon librerías como Pandas, NumPy, Matplotlib, Seaborn y Scikit-learn para la exploración, visualización y preparación de los datos.
 
-## 📚 Descripción
+El análisis reveló que la prevalencia de diabetes en el conjunto de datos es baja (aproximadamente 8,5 %), lo que evidencia un desbalance de clases. Las variables con mayor relación con la diabetes fueron los niveles de hemoglobina glicosilada (HbA1c) y glucosa en sangre, seguidas por el índice de masa corporal (BMI) y la edad. Se observó que las personas con valores altos de HbA1c o glucosa presentan una probabilidad considerablemente mayor de padecer diabetes.
 
-Este repositorio contiene un estudio completo sobre un conjunto de datos de predicción de diabetes, abordando desde la exploración inicial y visualización, hasta la construcción de modelos predictivos. El objetivo principal es analizar los factores asociados a la enfermedad y desarrollar modelos capaces de predecir la presencia de diabetes en pacientes, basándose en variables clínicas y de estilo de vida.
+Otras variables, como hipertensión y enfermedad cardíaca, mostraron asociaciones más débiles, pero aportan información complementaria. La variable *smoking_history* presentó categorías informativas, aunque con un grupo “No Info” que refleja registros incompletos. El conjunto de datos no contiene valores nulos, pero sí valores extremos en BMI y glucosa, lo que sugiere la necesidad de aplicar técnicas de detección y tratamiento de outliers antes del modelado.
 
----
-
-## 🎯 Objetivos
-
-- 🧪 **Análisis Exploratorio de Datos (EDA):** Comprender la distribución, correlaciones y patrones en las variables del dataset.
-- 📊 **Visualización de datos:** Mostrar gráficamente la relación entre variables relevantes para facilitar el análisis.
-- 🤖 **Modelado predictivo:** Desarrollar y comparar diferentes algoritmos de clasificación para predecir la aparición de diabetes.
-- 🏆 **Evaluación de modelos:** Medir el desempeño de los modelos mediante métricas como accuracy, precision, recall y f1-score.
-- 🔍 **Optimización:** Aplicar técnicas como validación cruzada y búsqueda de hiperparámetros para mejorar los resultados.
+La exploración gráfica mediante histogramas, boxplots y gráficos de densidad permitió visualizar la distribución de las variables clínicas y su relación con el diagnóstico de diabetes. El proyecto concluye que una preparación cuidadosa de los datos —normalización, codificación y manejo del desbalance— es esencial para desarrollar modelos predictivos confiables que ayuden a detectar la enfermedad de manera temprana y efectiva.
 
 ---
 
-## 🛠️ Tecnologías y Librerías Utilizadas
+### Identification of Factors Associated with Diabetes
 
-- **Python 🐍**
-- **Pandas**: Manipulación y análisis de datos.
-- **NumPy**: Operaciones numéricas.
-- **Matplotlib & Seaborn**: Visualización gráfica avanzada.
-- **Scikit-learn**:
-  - Preprocesamiento de datos (`StandardScaler`)
-  - Modelos de clasificación: `LogisticRegression`, `RandomForestClassifier`, `SVC`, `KNeighborsClassifier`
-  - Métricas de evaluación: `accuracy_score`, `precision_score`, `recall_score`, `f1_score`, `classification_report`, `confusion_matrix`
-  - Validación cruzada y optimización: `train_test_split`, `cross_val_score`, `GridSearchCV`
-- **Warnings**: Manejo de advertencias para un flujo limpio de trabajo.
+**Project Description:**
 
----
+This project performs exploratory data analysis and preparation on a dataset of 100,000 clinical records aimed at predicting diabetes. The main objective is to identify the key factors influencing the presence of the disease and build a foundation for predictive modeling. The workflow employs Python libraries such as Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn for data inspection, visualization, and preprocessing.
 
-## 🧠 Conclusiones y Análisis
+The analysis showed that diabetes prevalence is low (about 8.5 %), highlighting a class imbalance. The most relevant variables associated with diabetes were HbA1c level and blood glucose, followed by BMI and age. Individuals with high HbA1c or glucose levels displayed a markedly higher probability of having diabetes.
 
-- El análisis exploratorio permitió identificar variables altamente correlacionadas con la presencia de diabetes, como el nivel de glucosa en sangre y la edad.
-- Las visualizaciones mostraron la distribución desigual de las clases (desbalance), lo cual impacta en la selección y evaluación de los modelos.
-- Los modelos de clasificación entrenados (Logistic Regression, Random Forest, SVM, KNN) demostraron diferentes niveles de desempeño; los algoritmos de ensamble como Random Forest suelen ofrecer mejores resultados en datasets con variables heterogéneas.
-- La optimización de hiperparámetros y la validación cruzada ayudaron a mejorar la robustez y generalización de los modelos.
-- Se destaca la importancia del preprocesamiento, la normalización y la limpieza de datos para obtener predicciones confiables.
+Additional variables, including hypertension and heart disease, exhibited weaker but still informative associations. The *smoking_history* variable provided useful categorical information, though the “No Info” group indicated incomplete records. The dataset contained no missing values but included extreme outliers in BMI and glucose, emphasizing the need for outlier handling before training models.
 
----
-
-## 📈 ¿Qué puedes aprender aquí?
-
-- Cómo aplicar todo el flujo de trabajo de ciencia de datos en problemas reales de salud.
-- Técnicas de visualización para entender mejor los datos.
-- Implementación y comparación de modelos de clasificación supervisada.
-- Métodos de evaluación y optimización de modelos.
-- Buenas prácticas en la manipulación y análisis de datos clínicos.
-
----
-
-## 🚀 ¡Explora, aprende y contribuye!
-
-Si tienes ideas para mejorar el análisis, agregar nuevos modelos o explorar otras variables, ¡no dudes en abrir un issue o hacer un pull request!
-
----
-
-**Autor:** [Jesus-David-Silva-Rangel-19](https://github.com/Jesus-David-Silva-Rangel-19)  
-🌐 **Repositorio:** https://github.com/Jesus-David-Silva-Rangel-19/Diabetes-Data-Analysis-with-Python
+Graphical exploration through histograms, boxplots, and density plots helped visualize variable distributions and their relationships with diabetes outcomes. The project concludes that proper data preparation —including normalization, encoding, and class rebalancing— is crucial for building reliable predictive models to support early and effective diabetes detection.
