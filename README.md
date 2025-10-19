@@ -1,4 +1,4 @@
-### Identificación de Factores Riesgo Asociados a la Diabetes
+### Análisis de Factores de Riesgo para la Prevención y Detección Temprana de la Diabetes
 
 **Descripción del Proyecto:**
 
@@ -12,7 +12,7 @@ La exploración gráfica mediante histogramas, boxplots y gráficos de densidad 
 
 ---
 
-### Identification of Risk Factors Associated with Diabetes
+### Risk Factor Analysis for Early Detection and Prevention of Diabetes
 
 **Project Description:**
 
